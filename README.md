@@ -6,7 +6,6 @@
 <img src="https://imgur.com/ZeG278k.png">
 
 <h2>Sobre mi</h2>
-<p>Actualmente, me dedico a la programación en tiempo completo en L'avenir SAS, en el cual mi rol específico es Senior Back-end, administrador de servidores y contenedores Docker. </p>
 
  - Soy entusiasta a la tecnología nuevo 💻, como también a las antiguas. 💽
  - Actualmente, estoy aprendiendo algunas antiguas y nuevas tecnologías, software, lenguajes, entre otras.
